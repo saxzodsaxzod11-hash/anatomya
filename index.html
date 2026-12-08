@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ANATOMY 360 — 3D Inson anatomiyasi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+ <a class="brand" href="#"><span class="brand-mark">A<span>+</span></span><span><b>ANATOMY 360</b><small>INTERACTIVE HUMAN BODY ATLAS</small></span></a>
+ <nav><a href="#atlas" class="active">3D Atlas</a><a href="#organs">Organlar</a><a href="#about">Loyiha haqida</a></nav>
+ <button id="themeBtn" class="theme-btn" aria-label="Rang rejimi">☼</button>
+</header>
+<main>
+<section class="hero">
+ <div><div class="eyebrow"><i></i> INTERAKTIV TIBBIY TA’LIM PLATFORMASI</div>
+ <h1>Inson tanasini<br><em>3D formatda</em> o‘rganing.</h1>
+ <p>Organizmning asosiy a’zolarini 3D modelda ko‘ring, modelni aylantiring va organ ustiga bosib uning vazifasi hamda tuzilishini o‘rganing.</p>
+ <a class="primary-btn" href="#atlas">3D atlasni ochish <span>↘</span></a>
+ <div class="hero-points"><span>● 3D ko‘rinish</span><span>● Organlar tanlovi</span><span>● Erkak / ayol</span></div></div>
+ <div class="hero-orbit"><div class="orbit-ring"></div><div class="hero-human"><div class="h-head"></div><div class="h-body"></div><div class="h-arm l"></div><div class="h-arm r"></div><div class="h-leg l"></div><div class="h-leg r"></div><b>3D</b></div><span class="float-tag">HUMAN ANATOMY / 360°</span></div>
+</section>
+
+<section id="atlas" class="section">
+ <div class="section-head"><div><div class="eyebrow">01 — 3D ANATOMIK MODEL</div><h2>Organizmni o‘rganing</h2><p>Modelni sichqoncha bilan aylantiring. Organ ustiga bosing.</p></div>
+ <div class="gender-toggle"><button class="gender active" data-gender="male">♂ Erkak</button><button class="gender" data-gender="female">♀ Ayol</button></div></div>
+ <div class="atlas-layout">
+  <div class="viewer-wrap">
+   <div class="viewer-top"><span><i class="live"></i> 3D MODEL FAOL</span><span id="viewMode">FRONT VIEW</span></div>
+   <div id="scene" aria-label="Aylantirish va organlarni tanlash mumkin bo‘lgan 3D anatomiya modeli"></div>
+   <div class="viewer-hint">↔ Sichqoncha bilan aylantiring · G‘ildirak bilan yaqinlashtiring · Organni tanlang</div>
+   <div class="viewer-controls"><button id="resetView">⟳ Qayta markazlash</button><button id="toggleBody">◉ Tana qobig‘i</button></div>
+   <div id="threeFallback" class="fallback hidden">3D modelni yuklash uchun internet aloqasini yoqing va sahifani qayta oching.</div>
+  </div>
+  <aside class="organ-panel">
+   <label class="search"><span>⌕</span><input id="search" placeholder="Organni qidirish..." type="search"></label>
+   <div class="panel-label">ORGANLAR RO‘YXATI</div>
+   <div id="organList" class="organ-list"></div>
+   <div class="panel-tip"><b>✦ Eslatma</b><p>Model o‘quv maqsadida soddalashtirilgan. Haqiqiy anatomiya bundan ancha murakkab.</p></div>
+  </aside>
+ </div>
+</section>
+
+<section id="organs" class="section organ-details">
+ <div class="section-head"><div><div class="eyebrow">02 — ANATOMIK MA’LUMOT</div><h2 id="detailTitle">Yurak</h2><p id="detailLatin">Cor</p></div><span class="detail-tag">ORGAN PROFILE</span></div>
+ <div class="detail-grid">
+  <div class="detail-symbol" id="detailSymbol">♥</div>
+  <div class="detail-copy"><h3>Asosiy vazifasi</h3><p id="detailFunction"></p><h3>Tuzilishi va joylashuvi</h3><p id="detailStructure"></p><h3>Qiziqarli ma’lumot</h3><p id="detailFact"></p></div>
+ </div>
+</section>
+<section id="about" class="section about"><div class="about-card"><div class="about-plus">✚</div><div><div class="eyebrow">BILIM · ANATOMIYA · SALOMATLIK</div><h2>Bilim — sog‘lom kelajak poydevori.</h2><p>ANATOMY 360 anatomiyani o‘rganish uchun yaratilgan ta’limiy platforma. Model ko‘rgazmali va soddalashtirilgan.</p></div></div>
+<p class="disclaimer">Tibbiy eslatma: Saytdagi ma’lumotlar umumiy ta’limiy maqsadda. Ular tashxis yoki davolash tavsiyasi emas va shifokor maslahatining o‘rnini bosmaydi.</p></section>
+</main>
+<footer><b>ANATOMY 360</b><span>© 2026 · INTERACTIVE HUMAN BODY ATLAS</span><a href="#atlas">Yuqoriga ↑</a></footer>
+<script src="organs.js"></script><script type="module" src="3d.js"></script>
+</body></html>
